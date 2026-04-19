@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "wolt": {
+      "command": "./.venv/bin/wolt-mcp",
+      "args": [],
+      "env": {
+        "WOLT_DEFAULT_LAT": "59.4370",
+        "WOLT_DEFAULT_LON": "24.7536",
+        "WOLT_LANGUAGE": "en"
+      }
+    }
+  }
+}

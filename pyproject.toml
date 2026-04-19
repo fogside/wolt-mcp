@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wolt-mcp"
+version = "0.1.0"
+description = "Thin MCP server exposing Wolt consumer API for restaurant discovery and menu inspection"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "fogside" }]
+requires-python = ">=3.10"
+keywords = ["mcp", "model-context-protocol", "wolt", "fastmcp", "food-delivery", "restaurants"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "fastmcp>=0.9",
+    "requests>=2.31",
+]
+
+[project.urls]
+Homepage = "https://github.com/fogside/wolt-mcp"
+Repository = "https://github.com/fogside/wolt-mcp"
+Issues = "https://github.com/fogside/wolt-mcp/issues"
+
+[project.scripts]
+wolt-mcp = "wolt_mcp.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
